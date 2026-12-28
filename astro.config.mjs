@@ -7,7 +7,7 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://jrobertorma.github.io',
-	base: '/field-notes/',
+	base: '/field-notes',
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{

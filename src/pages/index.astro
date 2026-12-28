@@ -162,7 +162,7 @@ const recentPosts = allPosts.slice(0, 3);
 					<ul>
 						{featuredPosts.map((post) => (
 							<li>
-								<a href={`/blog/${post.id}/`}>
+								<a href={`${import.meta.env.BASE_URL}/blog/${post.id}/`}>
 									{post.data.category && (
 										<span class="category-badge">{post.data.category}</span>
 									)}
@@ -195,7 +195,7 @@ const recentPosts = allPosts.slice(0, 3);
 						<ul>
 							{recentPosts.map((post) => (
 								<li>
-									<a href={`/blog/${post.id}/`}>
+									<a href={`${import.meta.env.BASE_URL}/blog/${post.id}/`}>
 										{post.data.category && (
 											<span class="category-badge">{post.data.category}</span>
 										)}
@@ -219,7 +219,7 @@ const recentPosts = allPosts.slice(0, 3);
 					)
 				}
 				<div class="view-all">
-					<a href="/blog" class="button">View all notes &rarr;</a>
+					<a href={`${import.meta.env.BASE_URL}/blog`} class="button">View all notes &rarr;</a>
 				</div>
 			</section>
 		</main>
