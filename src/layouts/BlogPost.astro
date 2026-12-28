@@ -8,7 +8,7 @@ import Header from '../components/Header.astro';
 
 type Props = CollectionEntry<'blog'>['data'];
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, author, category } = Astro.props;
 ---
 
 <html lang="en">
@@ -49,6 +49,11 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 				margin-bottom: 0.5em;
 				color: rgb(var(--gray));
 			}
+			.author {
+				margin-bottom: 0.5em;
+				color: rgb(var(--gray-dark));
+				font-weight: 500;
+			}
 			.last-updated-on {
 				font-style: italic;
 			}
@@ -72,6 +77,9 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 								</div>
 							)}
 						</div>
+						<div class="author">
+							By {author}
+						</div>
 						<h1>{title}</h1>
 						<hr />
 					</div>
@@ -82,3 +90,4 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 		<Footer />
 	</body>
 </html>
+
